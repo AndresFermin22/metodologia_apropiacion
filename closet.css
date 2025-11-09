@@ -1,0 +1,15 @@
+.closet {
+border: 2px solid rgb(66, 64, 64);
+padding: 20px;
+background-color: rgb(206, 0, 0);
+}
+
+.closet__shoes {
+margin-top: 10px;
+background-color: rgb(197, 190, 168);
+}
+
+.closet__shoes-item {
+    font-weight: bold;
+    color: #0634ff;
+}
