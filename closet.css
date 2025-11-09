@@ -1,15 +1,27 @@
 .closet {
-border: 2px solid rgb(66, 64, 64);
+border: 3px solid rgb(0, 0, 0);
 padding: 20px;
-background-color: rgb(206, 0, 0);
+background-color: rgb(58, 14, 14);
 }
 
 .closet__shoes {
 margin-top: 10px;
-background-color: rgb(197, 190, 168);
+background-color: rgb(139, 136, 126);
 }
 
 .closet__shoes-item {
     font-weight: bold;
+
+}
+
+.closet__shoes-item--blue {
     color: #0634ff;
+}
+
+.closet__shoes-item--big {
+    font-size: 50px;
+}
+
+.closet__shoes-item--white {
+    color: white;
 }
